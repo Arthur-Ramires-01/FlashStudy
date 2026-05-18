@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeto Flash Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="tela-principal">
+    <header>
+      <h1>Flash <span>Study</span></h1>
+    </header>
+
+    <main>
+      <div class="coluna-esquerda">
+        <label for="pergunta">Pergunta</label>
+        <textarea id="pergunta" placeholder="Digite aqui sua pergunta"></textarea>
+
+        <label for="resposta">Resposta</label>
+        <textarea id="resposta" placeholder="Digite suas respostas aqui"></textarea>
+
+        <button id="botao_add">Adicionar</button>
+        <button id="botao_iniciar">Iniciar</button>
+      </div>
+
+      <div class="coluna-centro">
+        <p class="subtitulo">Treine para seus estudos</p>
+        <div class="contador">
+          <span id="total-cards">0</span>
+          <small>cards adicionado</small>
+        </div>
+      </div>
+
+      <div class="coluna-direita">
+        <div class="coluna-direita-header">
+          <span>Perguntas</span>
+          <span class="qnts" id="qnts">0</span>
+        </div>
+        <div id="lista_cards"></div>
+      </div>
+    </main>
+<footer>
+<p>Desenvolvido por <strong>Arthur Ramires Quirino</strong></p>
+<p>projeto pessoal para aprendizado em Desenvolvimento web</p>
+</footer>
+  </div>
+
+  <div id="Tela_quiz" style="display: none;">
+    <div class="virar-cards">
+      <div class="flip-card" id="flip-card">
+        <div class="flip-frente">
+          <p class="flip-label">Pergunta</p>
+          <p class="flip-texto" id="card_pergunta">Pergunta aparece aqui</p>
+          <p class="flip-dica">clique para revelar</p>
+        </div>
+        <div class="flip-costas">
+          <p class="flip-label">Resposta</p>
+          <p class="flip-texto" id="card_resposta">Resposta aparece aqui</p>
+        </div>
+      </div>
+    </div>
+    <div class="quiz-botoes">
+      <button id="btn_revelar">Revelar resposta</button>
+      <button id="botao_proximo">Próximo</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+
+</html>
